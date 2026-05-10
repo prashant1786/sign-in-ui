@@ -1,50 +1,81 @@
-# Welcome to your Expo app 👋
+# React Native Sign In UI
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile authentication interface built with React Native and Expo as part of the Mobile Development Cohort assignment. The app recreates a modern Dribbble-inspired Sign In screen using only core React Native components.
 
-## Get started
+## Screenshot
 
-1. Install dependencies
+![App Screenshot](./screenshot.png)
 
-   ```bash
-   npm install
-   ```
+## Features
 
-2. Start the app
+- App logo section
+- Sign In heading and subtitle
+- Email input field
+- Password input field
+- Sign In button
+- Social login buttons
+- Sign Up and Forgot Password actions
+- Responsive mobile layout
+- Built using only core React Native components
 
-   ```bash
-   npx expo start
-   ```
+## Tech Stack
 
-In the output, you'll find options to open the app in a
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- StyleSheet API
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+sign-in-ui/
+├── app/
+│   ├── _layout.tsx
+│   └── index.tsx
+├── assets/
+│   └── screenshot.png
+├── package.json
+├── tsconfig.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Components Used
 
-## Learn more
+- `SafeAreaView`
+- `ScrollView`
+- `View`
+- `Text`
+- `TextInput`
+- `TouchableOpacity`
+- `StatusBar`
 
-To learn more about developing your project with Expo, look at the following resources:
+## Design Reference
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Dribbble Design:
+https://dribbble.com/shots/24783022-osler-AI-Telehealth-Telemedicine-App-Sign-In-Sign-Up-UI
 
-## Join the community
+## Getting Started
 
-Join our community of developers creating universal apps.
+### Install dependencies
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm install
+```
+
+### Start Expo development server
+
+```bash
+npm start
+```
+
+or
+
+```bash
+npx expo start
+```
+
+### Run on Device
+
+- Install Expo Go on your Android or iOS device.
+- Scan the QR code shown in the terminal or browser.
